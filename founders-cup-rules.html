@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Remove the draft notice and noindex directive only after approving the rules. -->
+    <meta name="robots" content="noindex">
+    <title>Founders Cup 2027 – Official Competition Rules | Mini Golf Maker</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <style>
+        .fc-page { --ink: #25303d; --muted: #526172; --line: #dce4eb; --accent: #24566f; color: var(--ink); background: #f7f9fb; font-family: "Source Sans Pro", system-ui, sans-serif; font-size: 17px; line-height: 1.65; }
+        .fc-page *, .fc-page *::before, .fc-page *::after { box-sizing: border-box; }
+        .fc-page a { color: #205d79; text-decoration: underline; text-underline-offset: 3px; }
+        .fc-page a:focus-visible { outline: 3px solid #bf7626; outline-offset: 4px; }
+        .fc-page h1, .fc-page h2, .fc-page h3 { color: var(--ink); font-weight: 700; line-height: 1.22; letter-spacing: normal; text-transform: none; }
+        .fc-page h1 { font-size: clamp(2rem, 5vw, 3.25rem); margin: 0 0 .45em; }
+        .fc-page h2 { font-size: 1.55rem; margin: 0 0 .6em; }
+        .fc-page h3 { font-size: 1.1rem; margin: 1.25rem 0 .35rem; }
+        .fc-page p, .fc-page ul, .fc-page ol { margin: 0 0 1rem; }
+        .fc-page ul { list-style: disc; padding-left: 1.4rem; }
+        .fc-page ol { list-style: decimal; padding-left: 1.4rem; }
+        .fc-page li { padding-left: .2rem; margin-bottom: .4rem; }
+        .fc-page strong { font-weight: 700; color: var(--ink); }
+        .fc-header { background: #9b385e; border-bottom: 1px solid #9b385e; }
+        .fc-header .fc-nav a { color: #fff; text-decoration: none; }
+        .fc-header .fc-nav a:hover, .fc-header .fc-nav a:focus-visible { color: #fff; text-decoration: underline; }
+        .fc-header a:focus-visible { outline-color: #fff; }
+        .fc-wrap { max-width: 1000px; margin: auto; padding: 0 24px; }
+        .fc-header .fc-wrap { display: flex; gap: 1rem 2rem; align-items: center; justify-content: space-between; flex-wrap: wrap; padding-top: 18px; padding-bottom: 18px; }
+        .fc-brand { display: flex; align-items: center; gap: 12px; color: #fff !important; text-decoration: none !important; font-weight: 700; }
+        .fc-brand img { display: block; width: 112px; height: auto; }
+        .fc-nav { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: .9rem; }
+        .fc-main { padding-top: 36px; padding-bottom: 60px; }
+        .fc-notice { border: 1px solid #e3bb77; background: #fff4dd; color: #694712; padding: 16px 20px; border-radius: 8px; margin-bottom: 28px; }
+        .fc-paper { padding: clamp(20px, 5vw, 48px); background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+        .fc-kicker { font-size: .8rem; font-weight: 700; color: var(--accent); letter-spacing: .12em; text-transform: uppercase; margin-bottom: .7rem !important; }
+        .fc-lede { font-size: 1.12rem; color: var(--muted); }
+        .fc-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 24px 0; }
+        .fc-stat { background: #f0f5f8; border-radius: 8px; padding: 16px; color: var(--muted); font-size: .94rem; }
+        .fc-stat strong { display: block; font-size: 1.2rem; }
+        .fc-toc { background: #f7f9fb; padding: 20px; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 24px; }
+        .fc-toc ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 20px; padding-left: 1.2rem; margin: 0; }
+        .fc-section { border-top: 1px solid var(--line); padding: 26px 0 12px; scroll-margin-top: 18px; }
+        .fc-table { width: 100%; border-collapse: collapse; border-spacing: 0; margin: 1rem 0; background: #fff; font-size: .96rem; }
+        .fc-table th, .fc-table td { border-bottom: 1px solid var(--line); padding: 12px 10px; text-align: left; vertical-align: top; color: var(--ink); }
+        .fc-table th { font-weight: 700; background: #f0f5f8; }
+        .fc-table .fc-number { text-align: right; white-space: nowrap; }
+        .fc-footer { padding: 28px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; }
+        .fc-footer p { margin-bottom: .4rem; }
+        @media (max-width: 600px) { .fc-wrap { padding-left: 15px; padding-right: 15px; } .fc-stats, .fc-toc ul { grid-template-columns: 1fr; } .fc-main { padding-top: 20px; } .fc-table th, .fc-table td { padding: 8px 6px; } }
+        @media print { .fc-header, .fc-toc, .fc-footer { display: none; } .fc-page { background: white; font-size: 11pt; } .fc-wrap, .fc-main, .fc-paper { padding: 0; max-width: none; border: 0; } .fc-section h2, .fc-section h3 { break-after: avoid; } .fc-table tr, .fc-stats { break-inside: avoid; } }
+    </style>
+</head>
+<body class="fc-page">
+    <header class="fc-header">
+        <div class="fc-wrap">
+            <a class="fc-brand" href="index.html"><img src="images/logo.png" alt="Mini Golf Maker"></a>
+            <nav class="fc-nav" aria-label="Website navigation">
+                <a href="index.html">Home</a>
+                <a href="community-guidelines.html">Community Guidelines</a>
+                <a href="terms-of-service.html">Terms of Service</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+            </nav>
+        </div>
+    </header>
+    <main class="fc-wrap fc-main">
+        <aside class="fc-notice" aria-label="Draft status"><strong>DRAFT FOR ORGANIZER REVIEW — NOT YET EFFECTIVE.</strong> Eligibility, entry format, voting and judging procedures, award limits, deadlines and prize claims must be confirmed before publication or acceptance of entries.</aside>
+        <article class="fc-paper">
+            <p class="fc-kicker">Mini Golf Maker &middot; January 2027</p>
+            <h1>Founders Cup Official Competition Rules</h1>
+            <p class="fc-lede">A skill-based creative competition celebrating original virtual and mixed reality mini golf creations. Organized and funded by Emergent Grounds LLC.</p>
+            <p><strong>No purchase or entry fee is necessary. No wagering, betting, or random winner selection.</strong> This competition is separate from the Mini Golf Maker Social Media Video Challenge.</p>
+            <div class="fc-stats" aria-label="Competition at a glance">
+                <div class="fc-stat"><strong>Jan 8–24</strong>Course building and submission</div>
+                <div class="fc-stat"><strong>Jan 25–30</strong>Community voting</div>
+                <div class="fc-stat"><strong>$500 USD</strong>Monetary prize pool for eligible winners</div>
+            </div>
+            <nav class="fc-toc" aria-label="Rules sections">
+                <h2>Contents</h2>
+                <ul>
+                    <li><a href="#eligibility">Eligibility</a></li>
+                    <li><a href="#schedule">Schedule</a></li>
+                    <li><a href="#how-to-enter">How to enter</a></li>
+                    <li><a href="#content">Content and originality</a></li>
+                    <li><a href="#voting">Community voting</a></li>
+                    <li><a href="#judging">Judging and scoring</a></li>
+                    <li><a href="#prizes">Prizes and claims</a></li>
+                    <li><a href="#privacy">Privacy and permissions</a></li>
+                    <li><a href="#conduct">Fair play and administration</a></li>
+                    <li><a href="#contact">Organizer and contact</a></li>
+                </ul>
+            </nav>
+
+            <section class="fc-section" id="eligibility">
+                <h2>1. Eligibility</h2>
+                <p>The Founders Cup is open to players aged 13 or older, or the applicable minimum age for participation in their region if higher, who have a valid Mini Golf Maker account in good standing. Entrants under the age of majority must have a parent or legal guardian's permission and may participate for non-monetary recognition only, where allowed.</p>
+                <p>To be eligible for a monetary prize, an entrant must be a legal resident of one of the 50 United States or the District of Columbia, be at least 18 years old and have reached the age of majority in their jurisdiction at the time of entry. International entrants may receive non-monetary recognition where permitted, but are not eligible for monetary awards. Void where prohibited.</p>
+                <p>The organizer, its employees or contractors involved in administering or judging the contest, judges, and their immediate family and household members are not eligible for contest awards. Eligibility will be verified before payment. Do not supply personal identifying information in a public course, description, thumbnail, or comment.</p>
+            </section>
+
+            <section class="fc-section" id="schedule">
+                <h2>2. Competition schedule</h2>
+                <p>All dates are in 2027 and all times are Central Time (America/Chicago).</p>
+                <table class="fc-table">
+                    <thead><tr><th scope="col">Stage</th><th scope="col">Time</th></tr></thead>
+                    <tbody>
+                        <tr><td>Entries open</td><td>Friday, January 8, 12:00 a.m.</td></tr>
+                        <tr><td>Entries close</td><td>Sunday, January 24, 11:59 p.m. (through the end of that minute)</td></tr>
+                        <tr><td>Community voting opens</td><td>Monday, January 25, 12:00 a.m.</td></tr>
+                        <tr><td>Community voting closes</td><td>Saturday, January 30, 11:59 p.m. (through the end of that minute)</td></tr>
+                        <tr><td>Expected results announcement</td><td>January 31 or February 1, following judging and verification</td></tr>
+                    </tbody>
+                </table>
+                <p>The organizer's server time determines timely entry and voting. A local save alone is not a submission.</p>
+            </section>
+
+            <section class="fc-section" id="how-to-enter">
+                <h2>3. How to enter</h2>
+                <ol>
+                    <li>Download <a href="https://www.meta.com/experiences/8640442249403873">Mini Golf Maker</a>, a free-to-play Meta Quest app, and sign in with an eligible account.</li>
+                    <li>Build an original, playable mini golf creation using the game's virtual reality or mixed reality building tools.</li>
+                    <li>Save and test the finished creation. Give it an appropriate title, description, and thumbnail.</li>
+                    <li>Publish the finished creation to the in-game marketplace during the submission period using the Founders Cup entry mechanism.</li>
+                    <li>Verify that the submission is listed among the Founders Cup entries before the deadline.</li>
+                </ol>
+                <p>A complete VR course or a playable MR course submitted through the supported Blueprint format may qualify. Standalone decorative objects or incomplete obstacles do not qualify. Multiple distinct, original entries per creator are permitted. Duplicate or substantially identical entries may be treated as one submission.</p>
+                <p>Discord membership, paid Maker Coins, DLCs, and other purchases are not required. The free building tools may be used to create an eligible entry. Paid asset ownership and account spending will not be scored. Entrants must make their competition entries available for free judging and voting under the contest access mechanism.</p>
+            </section>
+
+            <section class="fc-section" id="content">
+                <h2>4. Content and originality</h2>
+                <ul>
+                    <li>Entries must reflect the entrant's own creative work. Original arrangements using authorized in-game assets and permitted remixes are allowed. A copied course or a minimally altered submission of another creator's work is not eligible.</li>
+                    <li>Entrants must hold all necessary rights and permissions for imported models, textures, images, audio, and other included content; license and attribution requirements must be met.</li>
+                    <li>Entries must comply with the <a href="community-guidelines.html">Community Guidelines</a>, <a href="terms-of-service.html">Terms of Service</a> and applicable laws and platform requirements.</li>
+                    <li>Entries must not expose personal information, encourage unsafe activity, or contain prohibited content. MR creations should be designed for use within a safe, appropriate physical play space.</li>
+                    <li>Entries must remain available and materially unchanged from the close of submissions through final judging. The organizer may address technical failures consistently and fairly.</li>
+                </ul>
+            </section>
+
+            <section class="fc-section" id="voting">
+                <h2>5. Community voting</h2>
+                <p>During the voting period, each eligible voting account receives three free competition votes under the in-game voting system. No additional votes may be bought, earned through purchases, or exchanged for real money. Players may access competition entries through the free competition voting mechanism.</p>
+                <p>Community feedback helps the judging panel understand how players respond to entries; it is advisory and does not replace the skill-based assessment. Votes and popularity are not a direct cash-prize score. No random draw is used.</p>
+                <p>Vote buying, fake or duplicate accounts, automated voting, vote trading, harassment and other manipulation are prohibited. Legitimate, non-incentivized community sharing is permitted.</p>
+            </section>
+
+            <section class="fc-section" id="judging">
+                <h2>6. Judging and scoring</h2>
+                <p>A judging panel appointed by Emergent Grounds LLC will assess eligible entries on the following published rubric. The same criteria apply across categories, taking into account the appropriate VR or MR format. Each judge scores entries out of 100; the final score is the average of the eligible judges' scores.</p>
+                <table class="fc-table">
+                    <thead><tr><th scope="col">Criterion</th><th scope="col">What judges evaluate</th><th scope="col" class="fc-number">Points</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>Creativity and originality</strong></td><td>Distinctive ideas, inventive obstacles, and imaginative design.</td><td class="fc-number">30</td></tr>
+                        <tr><td><strong>Gameplay and course design</strong></td><td>Playability, challenge, pacing, and enjoyment.</td><td class="fc-number">30</td></tr>
+                        <tr><td><strong>Execution and polish</strong></td><td>Functionality, presentation, attention to detail, and completeness.</td><td class="fc-number">20</td></tr>
+                        <tr><td><strong>Use of VR/MR and creation tools</strong></td><td>Thoughtful use of the medium and available building mechanics.</td><td class="fc-number">20</td></tr>
+                        <tr><td colspan="2"><strong>Total</strong></td><td class="fc-number"><strong>100</strong></td></tr>
+                    </tbody>
+                </table>
+                <p>In a tie, the higher creativity score prevails, followed by the higher gameplay score, then execution and use of creation tools. If still tied, a qualified independent judge will evaluate the tied entries using the same rubric and select the stronger entry on merit. No tie is resolved by chance.</p>
+                <p>Judges must disclose conflicts of interest and recuse themselves from scoring affected entries. Cash awards are determined among verified eligible entrants; non-monetary recognition can consequently go to a different creator. The organizer will maintain scoring and eligibility records sufficient to administer the contest fairly.</p>
+            </section>
+
+            <section class="fc-section" id="prizes">
+                <h2>7. Prizes and winner verification</h2>
+                <table class="fc-table">
+                    <thead><tr><th scope="col">Category</th><th scope="col" class="fc-number">Prize (USD)</th></tr></thead>
+                    <tbody>
+                        <tr><td>Best Overall Course (VR or MR)</td><td class="fc-number">$300</td></tr>
+                        <tr><td>Best Mixed Reality Course</td><td class="fc-number">$100</td></tr>
+                        <tr><td>Best Virtual Reality Course</td><td class="fc-number">$100</td></tr>
+                        <tr><td><strong>Total monetary prize pool</strong></td><td class="fc-number"><strong>$500</strong></td></tr>
+                    </tbody>
+                </table>
+                <p>One monetary award per creator: Best Overall is selected first, followed by the highest-scoring remaining eligible MR and VR entrants. A creator who receives the Best Overall monetary prize is not eligible for another monetary category prize. In-game featured marketplace placement and exclusive Founder recognition/items may also be awarded as described in the event information. These have no cash redemption value.</p>
+                <p>The organizer will announce provisional winners on the official website and in the game or community announcements. A provisional winner must contact <a href="mailto:emergentgroundsllc@gmail.com?subject=Founders%20Cup%20Prize%20Claim">emergentgroundsllc@gmail.com</a> within 14 calendar days of the results announcement and provide reasonable proof of account control, identity, age, and residency through a private verification process. No fee or purchase is required to claim a prize. Never send sensitive identification documents in a public channel or in an unsolicited message.</p>
+                <p>Verified monetary prizes will be paid in US dollars by Emergent Grounds LLC business check, delivered separately from the game. Prizes are not in-game currency redemptions, are not transferable, and may be subject to applicable taxes and legally required reporting. Winners are responsible for their own tax obligations.</p>
+                <p>If a provisional winner is ineligible, cannot be verified, declines the award, or does not claim within the stated period, the next highest-ranked eligible entry in that category may be selected using the same judging rules. If no eligible qualifying entry exists for a category, that category may remain unawarded.</p>
+            </section>
+
+            <section class="fc-section" id="privacy">
+                <h2>8. Privacy and creator rights</h2>
+                <p>Creators retain their rights in their original work, subject to the game's existing Terms of Service and the rights of others. By entering, an eligible creator permits Emergent Grounds LLC to display and capture the submitted creation as reasonably necessary for contest administration, judging, results announcements, and contest-related promotion, with creator attribution where practicable. This does not transfer ownership or override existing third-party licenses or marketplace remix permissions.</p>
+                <p>Contest data will be used for administering entries, judging, preventing abuse, communicating results, verifying eligibility and fulfilling awards. Personal information required for prize delivery or legal reporting will be requested privately from provisional monetary winners, used only as needed for those purposes and retained according to the applicable <a href="privacy-policy.html">Privacy Policy</a> and legal obligations. Public results may identify entrants by their public creator name and entry title, not their private mailing address or legal identity.</p>
+            </section>
+
+            <section class="fc-section" id="conduct">
+                <h2>9. Fair play and administration</h2>
+                <p>The organizer may disqualify entries or votes that breach these rules, violate eligibility requirements, infringe intellectual property, exploit the game, or compromise the fairness of the competition. Decisions must be based on these rules and the published judging criteria, not arbitrary preference or chance.</p>
+                <p>If a significant technical failure, fraud, legal requirement or other event beyond the organizer's reasonable control makes the competition unable to proceed fairly, the organizer may suspend or adjust affected procedures or deadlines to the extent reasonably necessary. Any updates will be clearly communicated on the official website, applied fairly, and will not retroactively reduce earned awards or disadvantage compliant entrants without a valid reason. Applicable law governs.</p>
+                <p>Participants may direct questions about their eligibility or an administrative decision to the organizer's official email address. The competition does not waive any rights or remedies that cannot lawfully be waived.</p>
+            </section>
+
+            <section class="fc-section" id="contact">
+                <h2>10. Organizer and contact</h2>
+                <p>Sponsored, organized, judged and funded by <strong>Emergent Grounds LLC</strong>, Missouri, United States. Meta, the Meta Horizon Store, Discord, and other third-party platforms do not sponsor, endorse, administer or pay prizes for this competition. The Organizer is solely responsible for the contest.</p>
+                <p>Competition questions and claims: <a href="mailto:emergentgroundsllc@gmail.com?subject=Founders%20Cup">emergentgroundsllc@gmail.com</a>.</p>
+                <p>Follow announcements through the <a href="index.html">official website</a> or the optional Discord community linked on the homepage. Discord membership is not required for entry or prize claims.</p>
+            </section>
+        </article>
+    </main>
+    <footer class="fc-footer">
+        <div class="fc-wrap">
+            <p>&copy; Emergent Grounds LLC. All rights reserved.</p>
+            <p><a href="index.html">Return to Mini Golf Maker</a> &middot; <a href="privacy-policy.html">Privacy Policy</a> &middot; <a href="terms-of-service.html">Terms of Service</a></p>
+        </div>
+    </footer>
+</body>
+</html>
